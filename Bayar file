@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>WhatsApp Saya</h2>
+  <p>Ini 089525191130.</p>
+
+  <button onclick="alert('file!')">
+    Cek WhatsApp
+  </button>
+</body>
+</html>
